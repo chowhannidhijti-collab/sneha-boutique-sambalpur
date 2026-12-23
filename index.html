@@ -3,437 +3,481 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sneha Boutique | Shop Sarees, Lehengas &amp; Ethnic Wear — Sambalpur</title>
-  <meta name="description" content="Shop sarees, bridal lehengas, anarkali gowns, kurtis &amp; ethnic wear at Sneha Boutique, Balaji Complex, 1st Floor, Veer Surendra Sai Marg, Sambalpur, Odisha 768001." />
+  <title>Sneha Boutique | Your One Stop Designer Fashion Destination — Sambalpur</title>
+  <meta name="description" content="Sneha Boutique in Balaji Complex, Golebazar, Sambalpur, Odisha. Exclusive sarees, bridal lehengas, designer suits, Indo-Western outfits, nightwear &amp; fashion jewellery." />
+  <meta property="og:title" content="Sneha Boutique — Sambalpur | Designer Sarees, Lehengas &amp; Ethnic Wear" />
+  <meta property="og:description" content="We are a house of exclusive sarees, suits, tops, dresses, nightwear, jewellery and everything a contemporary woman needs to bring out the best in herself." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Top Announcement Bar -->
-  <div class="top-bar">
-    <div class="container top-bar-inner">
-      <span>📍 Balaji Complex, 1st Floor, VSS Marg, Sambalpur • Open Today till 9:00 PM</span>
-      <div class="top-bar-links">
-        <a href="tel:+919090022310">📞 090900 22310</a>
-        <a href="https://www.instagram.com/snehaboutiquesambalpur/?hl=en" target="_blank" rel="noopener">📸 @snehaboutiquesambalpur (3K+)</a>
+  <!-- 1. Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="container announcement-inner">
+      <span>Balaji Complex, 1st Floor, VSS Marg, Beside Anand World, Golebazar, Sambalpur – 768001</span>
+      <div class="announcement-links">
+        <a href="tel:+919090022310">+91 9090022310</a>
+        <a href="https://www.instagram.com/snehaboutiquesambalpur/?hl=en" target="_blank" rel="noopener">@snehaboutiquesambalpur</a>
+        <button type="button" id="shareSiteBtn" style="background:none;border:none;color:inherit;cursor:pointer;font:inherit;padding:0">Share</button>
       </div>
     </div>
   </div>
 
-  <!-- Navigation -->
-  <header class="navbar" id="navbar">
+  <!-- 2. Premium Navigation Bar -->
+  <header class="navbar">
     <div class="container nav-inner">
-      <a href="#home" class="brand">
+      <a href="index.html" class="brand">
         <span class="brand-crest">SB</span>
-        <div class="brand-text">
+        <div>
           <span class="brand-name">Sneha Boutique</span>
-          <span class="brand-sub">Sambalpur • Ethnic &amp; Bridal</span>
+          <span class="brand-sub">Your One Stop Designer Fashion Destination</span>
         </div>
       </a>
 
       <nav class="nav-links" id="navLinks">
-        <a href="#collections">3D Dress Shop</a>
-        <a href="#gallery">Boutique Photos</a>
-        <a href="#shopping-visit">Book Visit / Order</a>
-        <a href="#reviews">Reviews (4.2★)</a>
-        <a href="#location">Google Map</a>
+        <a href="index.html" class="active">Home</a>
+        <a href="#catalog">Collections</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
       </nav>
 
       <div class="nav-actions">
-        <button class="btn btn-gold btn-sm" id="openBagBtn" type="button">
-          🛍️ Bag (<span id="bagCount">0</span>)
-        </button>
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+        <button type="button" class="icon-btn" id="openWishBtn" aria-label="Open Wishlist">♡ <span class="badge-count" id="wishCount">0</span></button>
+        <button type="button" class="icon-btn" id="openCartBtn" aria-label="Open Shopping Bag">🛍️ <span class="badge-count" id="cartCount">0</span></button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
           <span></span><span></span><span></span>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero" id="home">
-    <div class="hero-bg">
-      <img src="images/hero-boutique.jpg" alt="Sneha Boutique Showroom Interior in Sambalpur" />
-      <div class="hero-overlay"></div>
+  <!-- 3. Large Hero Image Slider -->
+  <section class="hero-slider">
+    <div class="hero-slides">
+      <div class="hero-slide active">
+        <img src="assets/images/boutique-interior-hero.jpg" alt="Sneha Boutique Showroom Interior in Sambalpur" />
+      </div>
+      <div class="hero-slide">
+        <img src="assets/images/saree-party-rose-model.jpg" alt="Designer Party Wear Saree Collection at Sneha Boutique" />
+      </div>
+      <div class="hero-slide">
+        <img src="assets/images/lehenga-pastel-pink-bridal.jpg" alt="Bridal Lehenga Collection at Sneha Boutique Sambalpur" />
+      </div>
     </div>
+    <div class="hero-overlay"></div>
     <div class="container hero-content">
-      <div class="hero-badge">
-        <span class="star-pill">★ 4.2</span>
-        <span>71 Google Reviews • Balaji Complex, Sambalpur</span>
-      </div>
-      <h1>Find Your Perfect Festive Look at <em>Sneha Boutique</em></h1>
-      <p class="hero-desc">
-        Welcome to <strong>Sneha Boutique</strong> on Veer Surendra Sai Marg, Sambalpur. Shop curated bridal lehengas, Sambalpuri &amp; Banarasi sarees, festive Anarkali gowns, kurtis &amp; ethnic wear in our interactive <strong>3D Dress Studio</strong>.
-      </p>
+      <div class="hero-pill">★ 4.2/5 (71 Google Reviews) • Golebazar, Sambalpur</div>
+      <h1>Elegance That <em>Defines You</em></h1>
+      <p class="hero-subtitle">Discover beautiful sarees, designer outfits and exclusive collections for every special moment.</p>
       <div class="hero-cta">
-        <a href="#collections" class="btn btn-gold">Shop 3D Dress Collection</a>
-        <a href="#shopping-visit" class="btn btn-outline-light">Book Showroom Visit</a>
-        <a href="https://maps.google.com/maps?rlz=1C1GCEB_enIN1177IN1177&mstk=AUtExfCQIzyCxObXmG8h7bfYrneRDnyZT24JOhBX-kQOujmMjboM9ljQinv4OjJbl8tztJt8YrqtXGgfpI0cwDToc1vcSkG2ZM7VW-cyIJWnaeC8NmJ74D1JHWyu-qvIdWJ0Es8qiroeygh46gq0Bwt4iZZiDtgu_z7Lq5DSdeyVSbct6ngQ5F_AD6p5aL23hXwb8X7q-9gpWBEhM982p5s6gsE2sukpqm0wh6XMaKGen__VmwC-ktUrqHChZNgbmgTl-c8iO_D-lhVn7CZDL-mp8NII&hl=en&pvq=Cg0vZy8xMWZ6dmprcnFsSg5TbmVoYSBCb3V0aXF1ZYABAZABAQ&fvr=1&vet=10CAAQoqAOahcKEwjwtfzRp9-YAxUAAAAAHQAAAAAQGQ..i&cs=0&um=1&ie=UTF-8&fb=1&gl=in&sa=X&ftid=0x3a21168126a6a505:0x276bf43fc81b0456" target="_blank" rel="noopener" class="btn btn-glass">📍 Directions</a>
+        <a href="#catalog" class="btn btn-gold">SHOP COLLECTION</a>
+        <a href="#categories" class="btn btn-outline-light">EXPLORE NOW</a>
       </div>
-
-      <div class="hero-stats">
-        <div class="stat-item">
-          <strong>4.2 / 5</strong>
-          <span>Google Rating (71)</span>
-        </div>
-        <div class="stat-item">
-          <strong>3K+</strong>
-          <span>Instagram Followers</span>
-        </div>
-        <div class="stat-item">
-          <strong>Open till 9 PM</strong>
-          <span>VSS Marg, Sambalpur</span>
-        </div>
-        <div class="stat-item">
-          <strong>3D View</strong>
-          <span>Interactive Dress Studio</span>
-        </div>
+      <div class="hero-dots" aria-label="Hero Slides">
+        <button type="button" class="hero-dot active" aria-label="Slide 1"></button>
+        <button type="button" class="hero-dot" aria-label="Slide 2"></button>
+        <button type="button" class="hero-dot" aria-label="Slide 3"></button>
       </div>
     </div>
   </section>
 
-  <!-- 3D Dress Studio Section -->
-  <section class="section studio-section" id="collections">
+  <!-- Search & Category Filter Catalog -->
+  <section class="section section-ivory" id="catalog">
     <div class="container">
       <div class="section-header">
-        <span class="eyebrow">Interactive 3D Garment Showcase</span>
-        <h2>Shop Our 3D Dress Collection</h2>
-        <p>Move your cursor over any dress for interactive 3D depth, click <strong>Inspect 3D</strong> to rotate, or add pieces to your shopping bag to reserve &amp; order on WhatsApp.</p>
+        <span class="eyebrow">Curated Wardrobe</span>
+        <h2>Explore All Boutique Collections</h2>
+        <p>We are a house of exclusive sarees, suits, tops, dresses, nightwear, jewellery and everything a contemporary woman needs to bring out the best in herself.</p>
       </div>
 
-      <div class="filter-pills" id="collectionFilters">
-        <button class="pill active" data-filter="all">All Collections</button>
-        <button class="pill" data-filter="lehenga">Bridal Lehengas</button>
-        <button class="pill" data-filter="saree">Silk Sarees</button>
-        <button class="pill" data-filter="anarkali">Festive Anarkali &amp; Gowns</button>
+      <div class="shop-toolbar">
+        <div class="search-box">
+          <input type="search" id="productSearch" placeholder="Search sarees, lehengas, suits, gowns, jewellery..." aria-label="Search products" />
+        </div>
+        <div class="filter-pills" id="catalogFilters">
+          <button type="button" class="pill active" data-cat="all">All</button>
+          <button type="button" class="pill" data-cat="Sarees">Sarees</button>
+          <button type="button" class="pill" data-cat="Lehengas">Lehengas</button>
+          <button type="button" class="pill" data-cat="Suits & Kurtis">Suits &amp; Kurtis</button>
+          <button type="button" class="pill" data-cat="Western & Indo-Western">Indo-Western</button>
+          <button type="button" class="pill" data-cat="Other Collections">Jewellery &amp; More</button>
+        </div>
       </div>
 
-      <div class="dress-grid">
-        <!-- Card 1: Lehenga -->
-        <article class="dress-card-3d" data-id="lehenga-crimson" data-category="lehenga" data-title="Crimson Zardozi Bridal Lehenga" data-price="14999" data-fabric="Pure Raw Silk with Hand-Embroidered Zardozi &amp; Resham" data-availability="In Stock at Balaji Complex, 1st Floor">
-          <div class="card-3d-inner">
-            <div class="card-badge">3D Studio • Bridal</div>
-            <div class="dress-stage">
-              <div class="stage-ring"></div>
-              <img src="images/dress-3d-lehenga.jpg" alt="3D Render of Royal Crimson Zardozi Bridal Lehenga" class="dress-3d-img" />
-            </div>
-            <div class="card-body">
-              <div class="title-price-row">
-                <h3>Crimson Zardozi Bridal Lehenga</h3>
-                <span class="price-tag">₹14,999</span>
-              </div>
-              <p>Intricate antique gold handwork with sculpted flared skirt and double organza dupatta.</p>
-              <div class="card-footer">
-                <button class="btn-inspect" type="button">🔄 Inspect 3D</button>
-                <button class="btn btn-maroon btn-sm btn-add-bag" type="button">🛍️ Add to Bag</button>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- Card 2: Saree -->
-        <article class="dress-card-3d" data-id="saree-sambalpuri" data-category="saree" data-title="Maroon &amp; Gold Zari Silk Saree" data-price="6499" data-fabric="Handwoven Maroon Silk with Pure Zari Border" data-availability="In Stock at Balaji Complex, 1st Floor">
-          <div class="card-3d-inner">
-            <div class="card-badge">3D Studio • Heritage</div>
-            <div class="dress-stage">
-              <div class="stage-ring"></div>
-              <img src="images/dress-3d-saree.jpg" alt="3D Render of Sambalpuri and Banarasi Gold Zari Saree" class="dress-3d-img" />
-            </div>
-            <div class="card-body">
-              <div class="title-price-row">
-                <h3>Maroon &amp; Gold Zari Silk Saree</h3>
-                <span class="price-tag">₹6,499</span>
-              </div>
-              <p>Odisha's timeless festive drape featuring rich pallu motifs and custom blouse piece.</p>
-              <div class="card-footer">
-                <button class="btn-inspect" type="button">🔄 Inspect 3D</button>
-                <button class="btn btn-maroon btn-sm btn-add-bag" type="button">🛍️ Add to Bag</button>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- Card 3: Anarkali -->
-        <article class="dress-card-3d" data-id="anarkali-emerald" data-category="anarkali" data-title="Emerald Festive Anarkali Gown" data-price="4999" data-fabric="Georgette &amp; Silk Lining with Sequins &amp; Gota Patti" data-availability="Ready-to-Wear &amp; Made-to-Measure">
-          <div class="card-3d-inner">
-            <div class="card-badge">3D Studio • Festive</div>
-            <div class="dress-stage">
-              <div class="stage-ring"></div>
-              <img src="images/dress-3d-anarkali.jpg" alt="3D Render of Emerald Green Festive Anarkali Gown" class="dress-3d-img" />
-            </div>
-            <div class="card-body">
-              <div class="title-price-row">
-                <h3>Emerald Festive Anarkali Gown</h3>
-                <span class="price-tag">₹4,999</span>
-              </div>
-              <p>Floor-length flowing silhouette with gold bodice detailing, ideal for receptions &amp; sangeet.</p>
-              <div class="card-footer">
-                <button class="btn-inspect" type="button">🔄 Inspect 3D</button>
-                <button class="btn btn-maroon btn-sm btn-add-bag" type="button">🛍️ Add to Bag</button>
-              </div>
-            </div>
-          </div>
-        </article>
-      </div>
+      <div class="product-grid" id="catalogGrid"></div>
     </div>
   </section>
 
-  <!-- Boutique & Google Maps Photo Gallery -->
-  <section class="section gallery-section" id="gallery">
+  <!-- 4. New Arrivals -->
+  <section class="section" id="new-arrivals">
     <div class="container">
       <div class="section-header">
-        <span class="eyebrow">Real Showroom &amp; Google Maps Showcase</span>
-        <h2>Inside Sneha Boutique, Sambalpur</h2>
-        <p>Located at Balaji Complex, 1st Floor (beside Anand World), Veer Surendra Sai Marg. Explore our boutique floor and Google Maps photo showcase.</p>
+        <span class="eyebrow">Just Landed</span>
+        <h2>New Arrivals</h2>
+        <p>Fresh festive drapes, pastel bridal silhouettes, and contemporary ethnic ensembles.</p>
       </div>
-
-      <div class="gallery-bento">
-        <div class="gallery-item gallery-large">
-          <img src="images/hero-boutique.jpg" alt="Sneha Boutique Showroom Display at Balaji Complex Sambalpur" />
-          <div class="gallery-caption">
-            <span>Showroom Floor • Balaji Complex, 1st Floor</span>
-            <h4>Curated Sarees, Lehengas &amp; Ethnic Wear</h4>
-          </div>
-        </div>
-        <div class="gallery-item">
-          <img src="images/dress-3d-lehenga.jpg" alt="Bridal Lehenga Collection at Sneha Boutique" />
-          <div class="gallery-caption">
-            <span>Bridal Studio</span>
-            <h4>Custom Bridal Lehengas</h4>
-          </div>
-        </div>
-        <div class="gallery-item">
-          <img src="images/dress-3d-saree.jpg" alt="Silk Sarees at Sneha Boutique Sambalpur" />
-          <div class="gallery-caption">
-            <span>Festive Weaves</span>
-            <h4>Sambalpuri &amp; Designer Sarees</h4>
-          </div>
-        </div>
-      </div>
-
-      <div class="gallery-actions">
-        <a href="https://maps.google.com/maps?rlz=1C1GCEB_enIN1177IN1177&mstk=AUtExfCQIzyCxObXmG8h7bfYrneRDnyZT24JOhBX-kQOujmMjboM9ljQinv4OjJbl8tztJt8YrqtXGgfpI0cwDToc1vcSkG2ZM7VW-cyIJWnaeC8NmJ74D1JHWyu-qvIdWJ0Es8qiroeygh46gq0Bwt4iZZiDtgu_z7Lq5DSdeyVSbct6ngQ5F_AD6p5aL23hXwb8X7q-9gpWBEhM982p5s6gsE2sukpqm0wh6XMaKGen__VmwC-ktUrqHChZNgbmgTl-c8iO_D-lhVn7CZDL-mp8NII&hl=en&pvq=Cg0vZy8xMWZ6dmprcnFsSg5TbmVoYSBCb3V0aXF1ZYABAZABAQ&fvr=1&vet=10CAAQoqAOahcKEwjwtfzRp9-YAxUAAAAAHQAAAAAQGQ..i&cs=0&um=1&ie=UTF-8&fb=1&gl=in&sa=X&ftid=0x3a21168126a6a505:0x276bf43fc81b0456" target="_blank" rel="noopener" class="btn btn-maroon">
-          📸 View Real Google Maps Photos &amp; Reviews
-        </a>
-        <a href="https://www.instagram.com/snehaboutiquesambalpur/?hl=en" target="_blank" rel="noopener" class="btn btn-outline-dark">
-          Follow @snehaboutiquesambalpur on Instagram
-        </a>
-      </div>
+      <div class="product-grid" data-product-section="new"></div>
     </div>
   </section>
 
-  <!-- Public Shopping & Showroom Visit Section -->
-  <section class="section admission-section" id="shopping-visit">
-    <div class="container admission-grid">
-      <div class="admission-info">
-        <span class="eyebrow">Open Daily Till 9:00 PM</span>
-        <h2>Shop in Store or Book Your Festive Look</h2>
-        <p>
-          Whether you are shopping for a wedding, festival, or everyday ethnic elegance, visit <strong>Sneha Boutique</strong> at Balaji Complex or reserve your preferred outfits online before coming in.
-        </p>
-
-        <div class="admission-tracks">
-          <div class="track-card">
-            <div class="track-icon">👰</div>
-            <div>
-              <h4>Bridal Lehenga &amp; Trousseau Shopping</h4>
-              <p>Try on hand-embroidered bridal lehengas, reception gowns, and coordinated dupattas with personal styling help.</p>
-            </div>
-          </div>
-          <div class="track-card">
-            <div class="track-icon">🧣</div>
-            <div>
-              <h4>Sambalpuri, Banarasi &amp; Festive Sarees</h4>
-              <p>Explore rich silk weaves, party-wear sarees, and matching designer blouse pieces.</p>
-            </div>
-          </div>
-          <div class="track-card">
-            <div class="track-icon">👗</div>
-            <div>
-              <h4>Kurtis, Salwar Suits &amp; Custom Fitting</h4>
-              <p>Latest readymade kurtis, salwar suits, and custom alteration/tailoring to fit you perfectly.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="direct-contact-box">
-          <span>Questions about stock or sizes? Call us:</span>
-          <a href="tel:+919090022310" class="phone-link">📞 090900 22310</a>
-        </div>
-      </div>
-
-      <div class="admission-form-card">
-        <h3>Reserve Outfits / Book Shopping Visit</h3>
-        <p class="form-sub">Tell us what you are looking for — we will keep your styles ready at Balaji Complex.</p>
-
-        <form id="shoppingForm">
-          <div class="form-group">
-            <label for="fullName">Full Name *</label>
-            <input type="text" id="fullName" name="fullName" placeholder="Enter your name" required />
-          </div>
-
-          <div class="form-row">
-            <div class="form-group">
-              <label for="phone">Phone / WhatsApp Number *</label>
-              <input type="tel" id="phone" name="phone" placeholder="e.g. 90900 22310" required />
-            </div>
-            <div class="form-group">
-              <label for="city">City / Area</label>
-              <input type="text" id="city" name="city" placeholder="e.g. Sambalpur" value="Sambalpur" />
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label for="shoppingCategory">What would you like to shop for? *</label>
-            <select id="shoppingCategory" name="shoppingCategory" required>
-              <option value="Bridal Lehenga Shopping">Bridal Lehenga Shopping</option>
-              <option value="Silk &amp; Festive Sarees">Silk &amp; Festive Sarees</option>
-              <option value="Anarkali Gowns &amp; Party Wear">Anarkali Gowns &amp; Party Wear</option>
-              <option value="Kurtis &amp; Salwar Suits">Kurtis &amp; Salwar Suits</option>
-            </select>
-          </div>
-
-          <div class="form-group">
-            <label for="visitSlot">Preferred Visit Time</label>
-            <select id="visitSlot" name="visitSlot">
-              <option value="Morning (10:30 AM - 1:30 PM)">Morning (10:30 AM – 1:30 PM)</option>
-              <option value="Afternoon (4:00 PM - 6:00 PM • Less Busy)">Afternoon (4:00 PM – 6:00 PM • Less Busy)</option>
-              <option value="Evening (6:00 PM - 9:00 PM)">Evening (6:00 PM – 9:00 PM)</option>
-            </select>
-          </div>
-
-          <div class="form-group">
-            <label for="notes">Color / Size / Budget Notes</label>
-            <textarea id="notes" name="notes" rows="3" placeholder="e.g. Maroon bridal lehenga, size M, visiting Saturday..."></textarea>
-          </div>
-
-          <button type="submit" class="btn btn-maroon btn-block">Confirm Shopping Request</button>
-        </form>
-
-        <div id="shoppingSuccess" class="admission-success" hidden>
-          <div class="success-icon">✅</div>
-          <h4>Shopping Request Ready!</h4>
-          <p id="successSummary"></p>
-          <div class="success-actions">
-            <a id="whatsappSendBtn" href="#" target="_blank" rel="noopener" class="btn btn-gold btn-sm">Send on WhatsApp (090900 22310)</a>
-            <button type="button" id="resetFormBtn" class="btn btn-outline-dark btn-sm">Submit Another Request</button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Google Reviews -->
-  <section class="section reviews-section" id="reviews">
+  <!-- 5. Shop By Category -->
+  <section class="section section-pink" id="categories">
     <div class="container">
       <div class="section-header">
-        <span class="eyebrow">Verified Customer Trust</span>
-        <h2>4.2 ★ Rating from 71 Google Reviews</h2>
-        <p>Loved by shoppers across Sambalpur for our garment variety, design quality, and friendly service.</p>
+        <span class="eyebrow">5 Signature Departments</span>
+        <h2>Shop By Category</h2>
+        <p>From heritage Sambalpuri &amp; silk sarees to Indo-Western dresses and fashion jewellery.</p>
       </div>
+      <div class="category-grid">
+        <div class="category-card">
+          <h3>Sarees</h3>
+          <ul class="category-list">
+            <li>Designer Sarees</li>
+            <li>Silk Sarees</li>
+            <li>Sambalpuri Sarees</li>
+            <li>Embroidered Sarees</li>
+            <li>Party Wear &amp; Traditional Sarees</li>
+            <li>Fancy Sarees</li>
+          </ul>
+          <a href="#saree-collection" class="category-link">Explore Sarees →</a>
+        </div>
+        <div class="category-card">
+          <h3>Lehengas</h3>
+          <ul class="category-list">
+            <li>Bridal Lehengas</li>
+            <li>Designer Lehengas</li>
+            <li>Party Wear Lehengas</li>
+            <li>Embroidered Lehengas</li>
+          </ul>
+          <a href="#bridal-collection" class="category-link">Explore Bridal →</a>
+        </div>
+        <div class="category-card">
+          <h3>Suits &amp; Kurtis</h3>
+          <ul class="category-list">
+            <li>Anarkali Suits</li>
+            <li>Designer &amp; Readymade Suits</li>
+            <li>Cotton Suits</li>
+            <li>Designer Kurtis</li>
+            <li>Palazzo Sets</li>
+          </ul>
+          <a href="#suit-collection" class="category-link">Explore Suits →</a>
+        </div>
+        <div class="category-card">
+          <h3>Western &amp; Indo-Western</h3>
+          <ul class="category-list">
+            <li>Western Dresses</li>
+            <li>Co-ord Sets</li>
+            <li>Tops &amp; Tunics</li>
+            <li>Gowns</li>
+            <li>Fashion Shirts</li>
+          </ul>
+          <a href="#indowestern-collection" class="category-link">Explore Indo-Western →</a>
+        </div>
+        <div class="category-card">
+          <h3>Other Collections</h3>
+          <ul class="category-list">
+            <li>Nightwear</li>
+            <li>Fashion Jewellery</li>
+            <li>Dress Materials</li>
+            <li>Blouse Pieces</li>
+            <li>Accessories</li>
+          </ul>
+          <a href="#jewellery-collection" class="category-link">Explore More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <!-- 6. Best Sellers -->
+  <section class="section section-ivory" id="best-sellers">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Customer Favorites</span>
+        <h2>Best Sellers</h2>
+        <p>Most requested bridal, festive, and party looks at our Sambalpur showroom.</p>
+      </div>
+      <div class="product-grid" data-product-section="bestseller"></div>
+    </div>
+  </section>
+
+  <!-- 7. Saree Collection -->
+  <section class="section" id="saree-collection">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Heritage &amp; Contemporary Drapes</span>
+        <h2>Saree Collection</h2>
+        <p>Sambalpuri weaves, silk sarees, embroidered drapes, and shimmering party-wear sarees.</p>
+      </div>
+      <div class="product-grid" data-product-section="saree"></div>
+    </div>
+  </section>
+
+  <!-- 8. Bridal Collection -->
+  <section class="section section-pink" id="bridal-collection">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Wedding &amp; Trousseau</span>
+        <h2>Bridal Collection</h2>
+        <p>Hand-embroidered crimson zardozi and pastel champagne lehengas crafted for unforgettable weddings.</p>
+      </div>
+      <div class="product-grid" data-product-section="bridal"></div>
+    </div>
+  </section>
+
+  <!-- 9. Designer Suit Collection -->
+  <section class="section section-ivory" id="suit-collection">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Effortless Ethnic Grace</span>
+        <h2>Designer Suit Collection</h2>
+        <p>Anarkali suits, cotton &amp; readymade suits, designer kurtis, and breathable palazzo sets.</p>
+      </div>
+      <div class="product-grid" data-product-section="suit"></div>
+    </div>
+  </section>
+
+  <!-- 10. Indo-Western Collection -->
+  <section class="section" id="indowestern-collection">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Modern Silhouettes</span>
+        <h2>Indo-Western Collection</h2>
+        <p>Evening gowns, co-ord sets, western dresses, tops, tunics, and fashion shirts.</p>
+      </div>
+      <div class="product-grid" data-product-section="indowestern"></div>
+    </div>
+  </section>
+
+  <!-- 11. Jewellery Collection -->
+  <section class="section section-ivory" id="jewellery-collection">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Finishing Touches</span>
+        <h2>Jewellery &amp; Accessories Collection</h2>
+        <p>Curated fashion jewellery, kundan sets, blouse pieces, dress materials, and nightwear.</p>
+      </div>
+      <div class="product-grid" data-product-section="jewellery"></div>
+    </div>
+  </section>
+
+  <!-- 12. Why Choose Sneha Boutique? -->
+  <section class="section section-pink">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">The Sneha Boutique Promise</span>
+        <h2>Why Choose Sneha Boutique?</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon">✨</div>
+          <h3>Curated Variety</h3>
+          <p>Sarees, lehengas, suits, Indo-Western wear, nightwear, and fashion jewellery under one roof.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">📍</div>
+          <h3>Prime Golebazar Location</h3>
+          <p>Easy-to-reach 1st Floor showroom at Balaji Complex, Veer Surendra Sai Marg, beside Anand World.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">💬</div>
+          <h3>Direct WhatsApp Styling</h3>
+          <p>Instant product enquiries, colour checks, and personal shopping assistance on +91 9090022310.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">★</div>
+          <h3>4.2/5 Rated Service</h3>
+          <p>Trusted by Sambalpur shoppers with 71 Google reviews praising service, variety, and designs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 13. Customer Reviews -->
+  <section class="section section-ivory" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Verified Google Rating</span>
+        <h2>4.2 / 5 from 71 Google Reviews</h2>
+        <p>Genuine feedback shared by visitors to Sneha Boutique, Sambalpur.</p>
+      </div>
       <div class="reviews-grid">
         <div class="review-card">
           <div class="stars">★★★★★</div>
-          <p class="quote">"Good service good place for shopping.."</p>
-          <span class="reviewer">— Google Review • Sambalpur</span>
+          <p class="review-quote">"Good service good place for shopping.."</p>
+          <span class="review-meta">Google Review • Sambalpur</span>
         </div>
         <div class="review-card">
           <div class="stars">★★★★★</div>
-          <p class="quote">"Good location, good garments"</p>
-          <span class="reviewer">— Google Review • Sambalpur</span>
+          <p class="review-quote">"Good location, good garments"</p>
+          <span class="review-meta">Google Review • Sambalpur</span>
         </div>
         <div class="review-card">
           <div class="stars">★★★★★</div>
-          <p class="quote">"Variety, good designs"</p>
-          <span class="reviewer">— Google Review • Sambalpur</span>
+          <p class="review-quote">"Variety, good designs"</p>
+          <span class="review-meta">Google Review • Sambalpur</span>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:28px;">
+        <a href="https://maps.google.com/maps?q=Sneha+Boutique+Balaji+Complex+Sambalpur" target="_blank" rel="noopener" class="btn btn-outline-dark">Read Google Reviews</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 14. Instagram Gallery -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">@snehaboutiquesambalpur</span>
+        <h2>Follow Our Fashion Journey</h2>
+        <p>Explore our latest boutique showcase and visit our official Instagram profile for fresh arrivals.</p>
+      </div>
+      <div class="insta-grid">
+        <a class="insta-tile" href="https://www.instagram.com/snehaboutiquesambalpur/?hl=en" target="_blank" rel="noopener"><img src="assets/images/saree-party-rose-model.jpg" alt="Sneha Boutique Instagram Showcase 1" loading="lazy" /></a>
+        <a class="insta-tile" href="https://www.instagram.com/snehaboutiquesambalpur/?hl=en" target="_blank" rel="noopener"><img src="assets/images/lehenga-pastel-pink-bridal.jpg" alt="Sneha Boutique Instagram Showcase 2" loading="lazy" /></a>
+        <a class="insta-tile" href="https://www.instagram.com/snehaboutiquesambalpur/?hl=en" target="_blank" rel="noopener"><img src="assets/images/suit-designer-palazzo.jpg" alt="Sneha Boutique Instagram Showcase 3" loading="lazy" /></a>
+        <a class="insta-tile" href="https://www.instagram.com/snehaboutiquesambalpur/?hl=en" target="_blank" rel="noopener"><img src="assets/images/indowestern-champagne-gown.jpg" alt="Sneha Boutique Instagram Showcase 4" loading="lazy" /></a>
+        <a class="insta-tile" href="https://www.instagram.com/snehaboutiquesambalpur/?hl=en" target="_blank" rel="noopener"><img src="assets/images/jewellery-kundan-bridal.jpg" alt="Sneha Boutique Instagram Showcase 5" loading="lazy" /></a>
+      </div>
+      <div style="text-align:center;margin-top:28px;">
+        <a href="https://www.instagram.com/snehaboutiquesambalpur/?hl=en" target="_blank" rel="noopener" class="btn btn-dark">FOLLOW US ON INSTAGRAM</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 15. Visit Our Boutique -->
+  <section class="section section-dark" id="visit">
+    <div class="container visit-grid">
+      <div>
+        <span class="eyebrow">Showroom &amp; Hours</span>
+        <h2>Visit Our Boutique</h2>
+        <p style="color:rgba(255,252,247,0.86)">Balaji Complex, 1st Floor, Veer Surendra Sai Marg, Beside Anand World, Golebazar, Sambalpur, Odisha – 768001, India.</p>
+        <table class="hours-table">
+          <tr><td>Monday – Wednesday</td><td>10:00 AM – 9:00 PM</td></tr>
+          <tr><td>Thursday</td><td>10:00 AM – 2:00 PM</td></tr>
+          <tr><td>Friday – Sunday</td><td>10:00 AM – 9:00 PM</td></tr>
+        </table>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <a href="tel:+919090022310" class="btn btn-gold btn-sm">Call Now: +91 9090022310</a>
+          <a href="https://maps.google.com/maps?q=Sneha+Boutique+Balaji+Complex+Veer+Surendra+Sai+Marg+Sambalpur+768001" target="_blank" rel="noopener" class="btn btn-outline-light btn-sm">Get Directions</a>
+        </div>
+      </div>
+      <div class="map-frame">
+        <iframe title="Sneha Boutique Sambalpur Google Map" src="https://maps.google.com/maps?q=Sneha%20Boutique%20Balaji%20Complex%20Veer%20Surendra%20Sai%20Marg%20Sambalpur%20Odisha%20768001&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- 16. Newsletter / Enquiry Section -->
+  <section class="section section-ivory" id="enquiry">
+    <div class="container">
+      <div class="enquiry-box">
+        <div>
+          <span class="eyebrow">Personal Styling &amp; Updates</span>
+          <h2>Send a Boutique Enquiry</h2>
+          <p style="color:var(--brown-muted)">Looking for a specific saree shade, bridal lehenga trial, or suit size? Send your enquiry below — it prepares an instant WhatsApp message to <strong>+91 9090022310</strong> (no backend database required on GitHub Pages).</p>
+        </div>
+        <div>
+          <form data-wa-form>
+            <div class="form-group">
+              <label for="eqName">Your Name</label>
+              <input type="text" id="eqName" name="Name" placeholder="Enter your name" required />
+            </div>
+            <div class="form-group">
+              <label for="eqPhone">Phone / WhatsApp</label>
+              <input type="tel" id="eqPhone" name="Phone" placeholder="+91 ..." required />
+            </div>
+            <div class="form-group">
+              <label for="eqInterest">Collection / Enquiry</label>
+              <textarea id="eqInterest" name="Enquiry" rows="2" placeholder="e.g. Bridal lehenga trial or Sambalpuri saree availability" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-dark btn-block">Send Enquiry via WhatsApp</button>
+          </form>
+          <p data-form-status hidden style="margin-top:10px;color:var(--dark-brown);font-size:.88rem;"></p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Google Map & Visit Us Section -->
-  <section class="section map-section" id="location">
-    <div class="container map-grid">
-      <div class="map-details">
-        <span class="eyebrow">Visit Our Showroom</span>
-        <h2>Find Us on Google Maps</h2>
-        <ul class="info-list">
-          <li>
-            <strong>📍 Address:</strong>
-            <span>Balaji Complex, 1st Floor, Veer Surendra Sai Marg (beside Anand World), Sambalpur, Odisha 768001</span>
-          </li>
-          <li>
-            <strong>🕒 Hours:</strong>
-            <span>Open Daily • Closes at 9:00 PM (4 PM is usually not too busy — ideal for calm shopping)</span>
-          </li>
-          <li>
-            <strong>📞 Phone:</strong>
-            <a href="tel:+919090022310">090900 22310</a>
-          </li>
-          <li>
-            <strong>📸 Instagram:</strong>
-            <a href="https://www.instagram.com/snehaboutiquesambalpur/?hl=en" target="_blank" rel="noopener">@snehaboutiquesambalpur (3K+ followers)</a>
-          </li>
-        </ul>
-
-        <div class="map-buttons">
-          <a href="https://maps.google.com/maps?rlz=1C1GCEB_enIN1177IN1177&mstk=AUtExfCQIzyCxObXmG8h7bfYrneRDnyZT24JOhBX-kQOujmMjboM9ljQinv4OjJbl8tztJt8YrqtXGgfpI0cwDToc1vcSkG2ZM7VW-cyIJWnaeC8NmJ74D1JHWyu-qvIdWJ0Es8qiroeygh46gq0Bwt4iZZiDtgu_z7Lq5DSdeyVSbct6ngQ5F_AD6p5aL23hXwb8X7q-9gpWBEhM982p5s6gsE2sukpqm0wh6XMaKGen__VmwC-ktUrqHChZNgbmgTl-c8iO_D-lhVn7CZDL-mp8NII&hl=en&pvq=Cg0vZy8xMWZ6dmprcnFsSg5TbmVoYSBCb3V0aXF1ZYABAZABAQ&fvr=1&vet=10CAAQoqAOahcKEwjwtfzRp9-YAxUAAAAAHQAAAAAQGQ..i&cs=0&um=1&ie=UTF-8&fb=1&gl=in&sa=X&ftid=0x3a21168126a6a505:0x276bf43fc81b0456" target="_blank" rel="noopener" class="btn btn-gold">Open in Google Maps</a>
-          <a href="tel:+919090022310" class="btn btn-outline-light">Call 090900 22310</a>
-        </div>
-      </div>
-
-      <div class="map-frame-wrap">
-        <iframe
-          title="Sneha Boutique Balaji Complex Sambalpur Map"
-          src="https://maps.google.com/maps?q=Sneha%20Boutique%20Balaji%20Complex%20Veer%20Surendra%20Sai%20Marg%20Sambalpur%20Odisha%20768001&t=&z=16&ie=UTF8&iwloc=&output=embed"
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"
-          allowfullscreen>
-        </iframe>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
+  <!-- 17. Premium Footer -->
   <footer class="footer">
-    <div class="container footer-inner">
-      <div>
-        <strong>Sneha Boutique</strong> • Balaji Complex, 1st Floor, VSS Marg, Sambalpur, Odisha 768001
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Sneha Boutique</h4>
+          <p>Your One Stop Designer Fashion Destination. Exclusive sarees, bridal lehengas, suits, tops, dresses, nightwear &amp; fashion jewellery in Sambalpur.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Photo Gallery</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact &amp; Location</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Collections</h4>
+          <ul>
+            <li><a href="#saree-collection">Sarees</a></li>
+            <li><a href="#bridal-collection">Bridal Lehengas</a></li>
+            <li><a href="#suit-collection">Suits &amp; Kurtis</a></li>
+            <li><a href="#indowestern-collection">Indo-Western</a></li>
+            <li><a href="#jewellery-collection">Jewellery &amp; More</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit &amp; Contact</h4>
+          <p>Balaji Complex, 1st Floor, VSS Marg, Beside Anand World, Golebazar, Sambalpur, Odisha – 768001</p>
+          <p><a href="tel:+919090022310">+91 9090022310</a> • <a href="https://www.instagram.com/snehaboutiquesambalpur/?hl=en" target="_blank" rel="noopener">@snehaboutiquesambalpur</a></p>
+        </div>
       </div>
-      <div>
-        <a href="tel:+919090022310">090900 22310</a> •
-        <a href="https://www.instagram.com/snehaboutiquesambalpur/?hl=en" target="_blank" rel="noopener">Instagram</a> •
-        <a href="#shopping-visit">Book Shopping Visit</a>
+      <div class="footer-bottom">
+        <span>© Sneha Boutique, Sambalpur. All rights reserved.</span>
+        <span>4.2/5 Google Rating (71 Reviews)</span>
       </div>
     </div>
   </footer>
 
-  <!-- Interactive 3D Dress Inspector Modal -->
-  <div class="modal-backdrop" id="dressModal" hidden>
-    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <button class="modal-close" id="closeModal" aria-label="Close 3D Viewer">✕</button>
+  <!-- Product Detail Modal -->
+  <div class="modal-backdrop" id="productModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+      <button type="button" class="modal-close" id="closeProductModal" aria-label="Close Product Detail">✕</button>
       <div class="modal-grid">
-        <div class="modal-3d-viewport" id="modalViewport">
-          <div class="viewport-hint">Move cursor or click buttons to rotate in 3D</div>
-          <img id="modalImg" src="" alt="3D Dress Preview" />
-        </div>
-        <div class="modal-info">
-          <span class="eyebrow">3D Dress Studio Inspector</span>
-          <h3 id="modalTitle">Dress Title</h3>
-          <p id="modalPrice" class="modal-price"></p>
-          <p id="modalFabric" class="modal-meta"></p>
-          <p id="modalAvail" class="modal-meta"></p>
-          <div class="modal-controls">
-            <button type="button" class="btn btn-outline-dark btn-sm" id="rotateLeftBtn">↺ Rotate Left</button>
-            <button type="button" class="btn btn-outline-dark btn-sm" id="rotateResetBtn">Reset 3D</button>
-            <button type="button" class="btn btn-outline-dark btn-sm" id="rotateRightBtn">↻ Rotate Right</button>
+        <div>
+          <div class="modal-zoom-wrap" id="modalZoomWrap" title="Click to Zoom">
+            <img id="modalMainImg" src="" alt="Product Preview" />
           </div>
-          <div class="modal-cta-stack">
-            <button type="button" id="modalAddBagBtn" class="btn btn-gold btn-block">🛍️ Add to Shopping Bag</button>
-            <a href="#shopping-visit" id="modalApplyBtn" class="btn btn-maroon btn-block">Reserve for Showroom Trial</a>
+          <div class="thumb-row" id="pmThumbs"></div>
+        </div>
+        <div>
+          <span class="eyebrow" id="pmCategory">Category</span>
+          <h3 id="pmTitle" style="font-size:2rem;">Product Name</h3>
+          <p id="pmPrice" style="font-weight:700;color:var(--champagne);margin:0 0 10px;"></p>
+          <p id="pmDesc" style="color:var(--brown-muted);font-size:.92rem;"></p>
+          <div class="form-group">
+            <label for="pmColorSelect">Color</label>
+            <select id="pmColorSelect"></select>
+          </div>
+          <div class="form-group">
+            <label for="pmSizeSelect">Size</label>
+            <select id="pmSizeSelect"></select>
+          </div>
+          <div class="form-group">
+            <label for="pmQtyInput">Quantity</label>
+            <input type="number" id="pmQtyInput" min="1" value="1" />
+          </div>
+          <div style="display:grid;gap:10px;margin-top:14px;">
+            <a id="pmWhatsappBtn" href="#" target="_blank" rel="noopener" class="btn btn-whatsapp btn-block">Enquire on WhatsApp</a>
+            <button type="button" id="pmAddBagBtn" class="btn btn-dark btn-block">Add to Shopping Bag</button>
+          </div>
+          <div style="margin-top:20px;">
+            <strong style="font-size:.84rem;text-transform:uppercase;letter-spacing:.08em;">Similar Recommendations</strong>
+            <div class="similar-grid" id="pmSimilar"></div>
           </div>
         </div>
       </div>
@@ -441,33 +485,37 @@
   </div>
 
   <!-- Shopping Bag Drawer -->
-  <div class="bag-backdrop" id="bagBackdrop" hidden>
-    <aside class="bag-drawer" role="dialog" aria-modal="true" aria-label="Shopping Bag">
-      <div class="bag-header">
-        <h3>🛍️ Your Shopping Bag</h3>
-        <button class="modal-close" id="closeBagBtn" aria-label="Close Bag">✕</button>
+  <div class="drawer-backdrop" id="cartDrawer" hidden>
+    <aside class="drawer-panel" role="dialog" aria-modal="true" aria-label="Shopping Bag">
+      <div class="drawer-header">
+        <h3>🛍️ Shopping Bag</h3>
+        <button type="button" class="modal-close" id="closeCartBtn">✕</button>
       </div>
-      <div class="bag-items" id="bagItems">
-        <p class="bag-empty">Your bag is empty. Add sarees, lehengas, or gowns from the 3D Dress Studio!</p>
-      </div>
-      <div class="bag-footer">
-        <div class="bag-total-row">
-          <span>Estimated Total</span>
-          <strong id="bagTotal">₹0</strong>
-        </div>
-        <a id="bagWhatsappBtn" href="#" target="_blank" rel="noopener" class="btn btn-gold btn-block">
-          Order / Reserve on WhatsApp (090900 22310)
-        </a>
+      <div class="drawer-body" id="cartDrawerBody"></div>
+      <div style="border-top:1px solid var(--border);padding-top:14px;">
+        <a id="cartWhatsappBtn" href="#" target="_blank" rel="noopener" class="btn btn-whatsapp btn-block">Enquire Bag on WhatsApp</a>
       </div>
     </aside>
   </div>
 
-  <!-- Floating Quick Call & WhatsApp Bar -->
-  <div class="floating-actions">
-    <a href="https://wa.me/919090022310?text=Hello%20Sneha%20Boutique%20Sambalpur%2C%20I%20would%20like%20to%20shop%20for%20sarees%20%2F%20lehengas." target="_blank" rel="noopener" class="float-btn float-wa" title="Chat on WhatsApp">💬 WhatsApp</a>
-    <a href="tel:+919090022310" class="float-btn float-call" title="Call Sneha Boutique">📞 Call</a>
+  <!-- Wishlist Drawer -->
+  <div class="drawer-backdrop" id="wishDrawer" hidden>
+    <aside class="drawer-panel" role="dialog" aria-modal="true" aria-label="Wishlist">
+      <div class="drawer-header">
+        <h3>♡ Saved Wishlist</h3>
+        <button type="button" class="modal-close" id="closeWishBtn">✕</button>
+      </div>
+      <div class="drawer-body" id="wishDrawerBody"></div>
+    </aside>
   </div>
 
-  <script src="script.js"></script>
+  <!-- Floating WhatsApp & Back-to-Top -->
+  <div class="floating-bar">
+    <button type="button" class="float-pill float-top" id="backToTop" aria-label="Back to top">↑ Top</button>
+    <a href="https://wa.me/919090022310?text=Hello%20Sneha%20Boutique%2C%20I%20would%20like%20to%20enquire%20about%20your%20collections." target="_blank" rel="noopener" class="float-pill float-wa">💬 WhatsApp</a>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photo Gallery | Sneha Boutique — Sambalpur</title>
+  <meta name="description" content="Explore the photo gallery of Sneha Boutique in Sambalpur: sarees, bridal lehengas, designer suits, fashion jewellery, and showroom interior." />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement-bar">
+    <div class="container announcement-inner">
+      <span>Balaji Complex, 1st Floor, VSS Marg, Beside Anand World, Golebazar, Sambalpur – 768001</span>
+      <div class="announcement-links">
+        <a href="tel:+919090022310">+91 9090022310</a>
+        <a href="https://www.instagram.com/snehaboutiquesambalpur/?hl=en" target="_blank" rel="noopener">@snehaboutiquesambalpur</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-crest">SB</span>
+        <div>
+          <span class="brand-name">Sneha Boutique</span>
+          <span class="brand-sub">Your One Stop Designer Fashion Destination</span>
+        </div>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="index.html#catalog">Collections</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="https://wa.me/919090022310" target="_blank" rel="noopener" class="btn btn-gold btn-sm">Enquire Now</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="section section-pink" style="padding:52px 0;">
+    <div class="container section-header" style="margin-bottom:0;">
+      <span class="eyebrow">Visual Lookbook</span>
+      <h1 style="font-size:clamp(2.2rem,4vw,3.4rem);">Sneha Boutique Photo Gallery</h1>
+      <p>Click any photograph for a full-screen lightbox preview with Next / Previous navigation.</p>
+    </div>
+  </section>
+
+  <section class="section section-ivory">
+    <div class="container">
+      <div class="filter-pills" id="galleryFilters" style="margin-bottom:30px;">
+        <button type="button" class="pill active" data-gal-cat="all">All Photos</button>
+        <button type="button" class="pill" data-gal-cat="Latest Arrivals">Latest Arrivals</button>
+        <button type="button" class="pill" data-gal-cat="Saree Collection">Saree Collection</button>
+        <button type="button" class="pill" data-gal-cat="Bridal Collection">Bridal Collection</button>
+        <button type="button" class="pill" data-gal-cat="Designer Suits">Designer Suits</button>
+        <button type="button" class="pill" data-gal-cat="Fashion Jewellery">Fashion Jewellery</button>
+        <button type="button" class="pill" data-gal-cat="Boutique Interior">Boutique Interior</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid"></div>
+
+      <div class="why-card" style="margin-top:42px;text-align:center;">
+        <h3>Customer Fashion Photos</h3>
+        <p>Tag <strong>@snehaboutiquesambalpur</strong> on Instagram or share your festive &amp; bridal look with us on WhatsApp (+91 9090022310) to be featured in our customer showcase.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-backdrop" id="lightboxModal" hidden>
+    <div class="modal-card" style="max-width:820px;text-align:center;background:var(--dark-brown);color:#fff;">
+      <button type="button" class="modal-close" id="lbClose" aria-label="Close Lightbox">✕</button>
+      <img id="lbImg" src="" alt="Gallery Preview" style="max-height:70vh;margin:0 auto 14px;border-radius:12px;" />
+      <p id="lbCaption" style="margin:0 0 14px;color:var(--champagne-light);"></p>
+      <div style="display:flex;justify-content:center;gap:12px;">
+        <button type="button" class="btn btn-outline-light btn-sm" id="lbPrev">← Previous</button>
+        <button type="button" class="btn btn-gold btn-sm" id="lbNext">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-bottom" style="border-top:none;padding-top:0;">
+      <span>© Sneha Boutique • Balaji Complex, 1st Floor, VSS Marg, Golebazar, Sambalpur – 768001</span>
+      <span><a href="tel:+919090022310">+91 9090022310</a> • <a href="index.html">Back to Home</a></span>
+    </div>
+  </footer>
+
+  <div class="floating-bar">
+    <button type="button" class="float-pill float-top" id="backToTop">↑ Top</button>
+    <a href="https://wa.me/919090022310?text=Hello%20Sneha%20Boutique%2C%20I%20saw%20your%20gallery%20and%20would%20like%20to%20enquire." target="_blank" rel="noopener" class="float-pill float-wa">💬 WhatsApp</a>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
